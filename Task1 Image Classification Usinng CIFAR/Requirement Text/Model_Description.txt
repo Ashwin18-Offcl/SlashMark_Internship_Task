@@ -1,0 +1,14 @@
+Model: Convolutional Neural Network (CNN)
+
+Layers:
+- Conv2D (32 filters)
+- ReLU Activation
+- MaxPooling
+- Conv2D (64 filters)
+- Flatten
+- Dense (64 neurons)
+- Output Layer (Softmax - 10 classes)
+
+Optimizer: Adam
+Loss: Sparse Categorical Crossentropy
+Metrics: Accuracy
